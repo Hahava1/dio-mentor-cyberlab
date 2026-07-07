@@ -1,0 +1,6 @@
+{
+  "sistema": "Kali Linux",
+  "tipo": "Sistema Operacional Atacante",
+  "descricao": "Distribuição Linux baseada em Debian, desenvolvida para auditoria de segurança e testes de intrusão.",
+  "uso_no_laboratorio": "Atua como a máquina principal de onde os testes e comandos de rede são disparados contra as máquinas vulneráveis locais."
+}

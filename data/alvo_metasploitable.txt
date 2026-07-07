@@ -1,0 +1,4 @@
+[SISTEMA ALVO: METASPLOITABLE 2]
+- Descrição: Máquina virtual baseada em Ubuntu Server propositalmente vulnerável, projetada para treinar o uso de ferramentas de segurança.
+- Serviços Ativos e Vulneráveis no Lab: SSH (porta 22), Telnet (porta 23), FTP (porta 21).
+- Objetivo no Laboratório: Atuar como o receptor dos testes de intrusão e de autenticação, permitindo validar a eficácia de ferramentas como o Medusa de forma contida e segura.

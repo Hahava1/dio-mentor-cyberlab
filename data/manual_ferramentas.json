@@ -1,0 +1,30 @@
+[
+  {
+    "ferramenta": "Medusa",
+    "categoria": "Força Bruta Paralela / Autenticação",
+    "descricao": "Ferramenta rápida e modular para testes de login de força bruta baseada em rede.",
+    "alvo_ideal": "Metasploitable 2 (Rede Local)",
+    "sintaxe_basica": "medusa -h [IP_ALVO] -u [USUARIO] -P [CAMINHO_WORDLIST] -M [MODULO_SERVICO]",
+    "parametros_principais": {
+      "-h": "Especifica o IP ou hostname do host alvo.",
+      "-u": "Especifica o nome do usuário a ser testado.",
+      "-P": "Caminho para o arquivo contendo a lista de senhas (wordlist).",
+      "-M": "Módulo do serviço a ser testado (ex: ssh, ftp, telnet)."
+    },
+    "mitigacao_recomendada": "Implementar bloqueios automáticos por tentativas falhas (ex: Fail2Ban) e usar chaves públicas criptográficas em vez de senhas convencionais."
+  },
+  {
+    "ferramenta": "Nmap",
+    "categoria": "Varredura de Rede / Reconhecimento",
+    "descricao": "Ferramenta de código aberto usada para descobrir hosts e serviços em uma rede, criando um mapa da topologia.",
+    "alvo_ideal": "Metasploitable 2 ou sub-redes locais (ex: 192.168.x.0/24)",
+    "sintaxe_basica": "nmap [TIPO_VARREDURA] [OPCOES] [IP_ALVO]",
+    "parametros_principais": {
+      "-sn": "Ping Scan (descobre quais IPs estão ativos sem escanear portas).",
+      "-sV": "Detecta a versão dos serviços rodando nas portas abertas.",
+      "-p-": "Escaneia todas as 65535 portas.",
+      "-T4": "Acelera a varredura (ideal para redes locais rápidas)."
+    },
+    "mitigacao_recomendada": "Configurar firewalls (iptables/UFW) para bloquear tráfego não autorizado, fechar portas sem uso e implementar IDS (ex: Snort)."
+  }
+]
